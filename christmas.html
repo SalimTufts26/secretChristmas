@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crimas</title>
+</head>
+<body>
+    <style>
+        .merry {
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: 50px;
+            padding: 50px;
+            height: 100%;
+            border: dotted green 5px;
+        }
+        .merry h1 {
+            border: solid white;
+            background-color: black;
+            padding: 50px 180px 50px 180px;
+        }
+        .merry .img {
+            position: relative;
+            top: 30px;
+            display: flex;
+            gap: 50px
+        }
+
+        #ground {
+            width: 100%;
+            height: 200px;
+        }
+        #wanderer {
+            position: relative;
+        }
+        .snow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        .people {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            position: relative;
+            top: 50px;
+            width: 70%;
+        }
+        html {
+            background-color: black;
+        }
+        body {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-image: url("./snow.gif");
+            border: dotted red 5px;
+        }
+    </style>
+    <div class="merry">
+        <div class="img">
+            <img src="./bunny.png" width="150px">
+            <img src="./flop.png" width="150px">
+        </div>
+        <h1>Merry Christmas!</h1>
+        <audio src="./Heart by a string.mp3" controls></audio>
+    </div>
+
+    <div class="snow">
+        <div class="people">
+            <img src="./repo.png" width="100px" height="200px" id="repo">
+            <img src="./tree.png" height="400px">
+            <img src="./wanderer.png" width="150px" height="250px" id="wanderer">
+            
+        </div>
+        <img src="./clouds.png" id="ground">
+    </div>
+</body>
+</html>
